@@ -1,0 +1,147 @@
+body {
+    margin: 0;
+    font-family: "Georgia", serif;
+    background-color: #111;
+    color: #d4af37;
+}
+
+header {
+    text-align: center;
+    padding: 40px 0;
+    background-color: #000;
+    border-bottom: 1px solid #d4af37;
+}
+
+header h1 {
+    font-size: 48px;
+    letter-spacing: 3px;
+}
+
+nav {
+    text-align: center;
+    margin-top: 20px;
+}
+
+nav a {
+    color: #d4af37;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 20px;
+}
+
+.container {
+    width: 90%;
+    max-width: 700px;
+    margin: 50px auto;
+    line-height: 1.8;
+}
+
+.price-item {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #d4af37;
+    padding: 10px 0;
+}<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Vintage Barber</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>VINTAGE BARBER</h1>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="prices.html">Tarifs</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h2>Bienvenue</h2>
+    <p>Bienvenue dans votre salon de coiffure pour hommes à Khouribga.</p>
+
+    <h3>Horaires :</h3>
+    <p>🕘 9h00 → 22h30</p>
+
+    <h3>Adresse :</h3>
+    <p>📍 Khouribga – near Tavola d’Oro</p>
+
+    <a href="tel:0634480309" style="color:#d4af37; font-size:22px;">📞 0634480309</a>
+</div>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Tarifs - Vintage Barber</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>TARIFS</h1>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="prices.html">Tarifs</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <div class="price-item"><span>Coupe simple</span><span>30 dh</span></div>
+    <div class="price-item"><span>Coupe + Barbe</span><span>50 dh</span></div>
+    <div class="price-item"><span>Lavage cheveux</span><span>Gratuit</span></div>
+    <div class="price-item"><span>Tour d’oreille</span><span>30 dh</span></div>
+    <div class="price-item"><span>Brushing</span><span>20 dh</span></div>
+    <div class="price-item"><span>Protéine</span><span>200+ dh</span></div>
+    <div class="price-item"><span>Coloration</span><span>100+ dh</span></div>
+    <div class="price-item"><span>Défrisage</span><span>50 dh</span></div>
+    <div class="price-item"><span>Épilation à la cire (visage)</span><span>40 dh</span></div>
+    <div class="price-item"><span>Soin du visage complet</span><span>150 dh</span></div>
+
+</div>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact - Vintage Barber</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>CONTACT</h1>
+    <nav>
+        <a href="index.html">Accueil</a>
+        <a href="prices.html">Tarifs</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<div class="container">
+
+    <h3>📞 Téléphone :</h3>
+    <p><a href="tel:0634480309" style="color:#d4af37;">0634480309</a></p>
+
+    <h3>📍 Adresse :</h3>
+    <p>Khouribga – near Tavola d’Oro</p>
+
+    <h3>🕘 Horaires :</h3>
+    <p>9h00 → 22h30</p>
+
+    <h3>📌 Google Maps :</h3>
+    <a style="color:#d4af37;" href="https://www.google.com/maps/search/Tavola+d’Oro+Khouribga" target="_blank">
+        Ouvrir la localisation
+    </a>
+
+</div>
+
+</body>
+</html>
